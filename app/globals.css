@@ -154,7 +154,7 @@
   --dur-slow:   560ms;
   --dur-slower: 1100ms;
 
-  /* ---------- Type families (set by next/font in layout) ---------- */
+  /* ---------- Type families (self-hosted via @fontsource, imported in layout) ---------- */
   --font-display:   var(--font-cinzel-var, "Cinzel", serif);
   --font-editorial: var(--font-cormorant-var, "Cormorant Garamond", serif);
   --font-body:      var(--font-manrope-var, "Manrope", sans-serif);
