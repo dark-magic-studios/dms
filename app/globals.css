@@ -1303,7 +1303,7 @@ em {
   font-size: clamp(24px, 3vw, 30px);
   letter-spacing: 0.02em;
   /* Names render as authored — hocus and signum are lowercase brands,
-     Vitreus, Forgeboard and Pulsebook are not. */
+     Vitreus, Hextab and Pulsebook are not. */
   color: var(--smoke-7);
   line-height: 1;
 }

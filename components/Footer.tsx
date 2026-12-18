@@ -30,6 +30,7 @@ export default function Footer() {
             <TrackedLink className="dm-footer__link" href="/products/vitreus" eventName="nav_click" eventCategory="navigation" eventLabel="footer_vitreus">Vitreus</TrackedLink>
             <TrackedLink className="dm-footer__link" href="https://gitmoire.dev" external eventName="nav_click" eventCategory="navigation" eventLabel="footer_gitmoire">gitmoire (free)</TrackedLink>
             <TrackedLink className="dm-footer__link" href="/tools/signum" eventName="nav_click" eventCategory="navigation" eventLabel="footer_signum">Signum (free)</TrackedLink>
+            <TrackedLink className="dm-footer__link" href="https://hextab.app" external eventName="nav_click" eventCategory="navigation" eventLabel="footer_hextab">Hextab (soon)</TrackedLink>
           </div>
           <div>
             <div className="dm-footer__head">Work with us</div>

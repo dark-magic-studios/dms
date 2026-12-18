@@ -61,7 +61,7 @@ export default function HomeTeasers() {
           <div className="dm-eyebrow">— What we&apos;re building</div>
           <h3 className="dm-teaser__title">hocus &amp; gitmoire first.</h3>
           <p className="dm-teaser__lede">
-            Everything else — Vitreus, Signum, Forgeboard, Pulsebook — follows behind
+            Everything else — Vitreus, Signum, Hextab, Pulsebook — follows behind
             the two we ship hardest on. No dates we cannot keep.
           </p>
           <ul className="dm-teaser__lineup" role="list">
