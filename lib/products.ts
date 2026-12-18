@@ -1,4 +1,4 @@
-import { Signature, Vote, HeartPulse } from "lucide-react";
+import { Signature, HeartPulse } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export type ProductStatus = "live" | "free" | "building" | "soon";
@@ -97,7 +97,7 @@ export const COMING_SOON: Product[] = [
     status: "soon",
     statusLabel: "Early access soon",
     href: "https://hextab.app",
-    Icon: Vote,
+    mark: "/products/hextab/mark.png",
   },
   {
     slug: "pulsebook",
