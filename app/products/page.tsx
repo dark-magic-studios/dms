@@ -8,7 +8,7 @@ import { BUILDING, FREE_TOOLS, COMING_SOON } from "@/lib/products";
 export const metadata: Metadata = {
   title: "Products — Dark Magic Studios",
   description:
-    "Everything Dark Magic Studios is building: Hocus and Vitreus in active development, Gitmoire and Signum free for developers, Forgeboard and Pulsebook on the way.",
+    "Everything Dark Magic Studios is building: Hocus and Vitreus in active development, Gitmoire and Signum free for developers, Hextab and Pulsebook on the way.",
 };
 
 const GROUPS = [

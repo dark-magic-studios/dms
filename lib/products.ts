@@ -88,14 +88,15 @@ export const FREE_TOOLS: Product[] = [
 
 export const COMING_SOON: Product[] = [
   {
-    slug: "forgeboard",
-    name: "Forgeboard",
-    tagline: "ask · vote · ship · announce",
+    slug: "hextab",
+    name: "Hextab",
+    tagline: "changelog · roadmap · player feedback",
     description:
-      "Feature requests, voting, a public roadmap, and a changelog in one place — built for indie game developers, and priced like it. The existing options are sold to enterprises and charge accordingly.",
-    tags: ["Indie games", "Roadmap", "Changelog"],
+      "The backoffice for indie developers. Keep your changelog, public roadmap and player feedback in one place, drop in widgets for bug reports and feature requests, and plug in Steam if your game lives there.",
+    tags: ["Indie games", "Roadmap", "Changelog", "Steam"],
     status: "soon",
-    statusLabel: "Coming soon",
+    statusLabel: "Early access soon",
+    href: "https://hextab.app",
     Icon: Vote,
   },
   {

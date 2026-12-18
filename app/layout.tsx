@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     template: "%s",
   },
   description:
-    "A small independent studio building developer tools, apps, and game systems. Hocus and Vitreus in development, Signum free in your browser, Forgeboard and Pulsebook on the way.",
+    "A small independent studio building developer tools, apps, and game systems. Hocus and Vitreus in development, Signum free in your browser, Hextab and Pulsebook on the way.",
   openGraph: {
     title: "Dark Magic Studios — apps, tools & software",
     description:

@@ -14,7 +14,7 @@ A Next.js marketing site, studio portfolio, and **lead-gen funnel**. It is not a
 ## Goals (in priority order)
 1. **Brand growth**: make Dark Magic Studios recognisable and credible to game devs and developers.
 2. **Lead generation**: visitors reach `hello@darkmagicstudios.com` with clear fit signals (see good/bad-fit lists on `/services`).
-3. **Product awareness**: Hocus live, Vitreus in development, Signum free, Forgeboard and Pulsebook on the bench.
+3. **Product awareness**: Hocus live, Vitreus in development, Signum free, Hextab and Pulsebook on the bench.
 
 ## Site map
 | Route | Purpose |
@@ -32,7 +32,7 @@ A Next.js marketing site, studio portfolio, and **lead-gen funnel**. It is not a
 | Hocus | Live |
 | Vitreus | In development |
 | Signum | Free tool |
-| Forgeboard | Coming soon (indie game feature requests, roadmap, changelog) |
+| Hextab | Early access soon, [hextab.app](https://hextab.app) (changelog, public roadmap, player feedback) |
 | Pulsebook | Coming soon (mood/habit journal with real cross-device sync) |
 
 ## Analytics events
