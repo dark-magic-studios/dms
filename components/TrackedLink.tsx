@@ -35,8 +35,9 @@ export default function TrackedLink({
     );
   }
 
+  // Signum pulls in third-party fonts, so nothing loads before the click.
   return (
-    <Link href={href} onClick={handleClick} {...rest}>
+    <Link href={href} prefetch={false} onClick={handleClick} {...rest}>
       {children}
     </Link>
   );

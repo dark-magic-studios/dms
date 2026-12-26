@@ -1,32 +1,24 @@
 import type { Metadata } from "next";
 import GoogleAnalytics from "@/components/GoogleAnalytics";
-import "@fontsource/cinzel/latin-400.css";
-import "@fontsource/cinzel/latin-500.css";
-import "@fontsource/cinzel/latin-700.css";
-import "@fontsource/cormorant-garamond/latin-400.css";
-import "@fontsource/cormorant-garamond/latin-400-italic.css";
-import "@fontsource/cormorant-garamond/latin-500.css";
-import "@fontsource/cormorant-garamond/latin-500-italic.css";
-import "@fontsource/manrope/latin-300.css";
-import "@fontsource/manrope/latin-400.css";
-import "@fontsource/manrope/latin-500.css";
-import "@fontsource/manrope/latin-600.css";
+import "@fontsource/jetbrains-mono/latin-300.css";
 import "@fontsource/jetbrains-mono/latin-400.css";
 import "@fontsource/jetbrains-mono/latin-500.css";
+import "@fontsource/jetbrains-mono/latin-700.css";
 import "./globals.css";
+import "./landing.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://darkmagicstudios.com"),
   title: {
-    default: "Dark Magic Studios — apps, tools & software",
+    default: "Dark Magic Studios: developer tools and a wrestling game",
     template: "%s",
   },
   description:
-    "A small independent studio building developer tools, apps, and game systems. Hocus and Vitreus in development, Signum free in your browser, Hextab and Pulsebook on the way.",
+    "A ghost studio that makes developer tools and one wrestling game. Gitmoire, Hocus, Signum, Dark Magic Themes, Booker Blitz, and Hextab on the way.",
   openGraph: {
-    title: "Dark Magic Studios — apps, tools & software",
+    title: "Dark Magic Studios: developer tools and a wrestling game",
     description:
-      "A small independent studio building developer tools, apps, and game systems.",
+      "A ghost studio that makes developer tools and one wrestling game.",
     url: "/",
     siteName: "Dark Magic Studios",
     type: "website",
@@ -40,7 +32,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" data-scroll-behavior="smooth">
       <body>
         <GoogleAnalytics />
         {children}
