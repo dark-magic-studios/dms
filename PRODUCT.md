@@ -1,49 +1,51 @@
 # PRODUCT — Dark Magic Studios site (dms)
 
 ## Vision
-The public face of Dark Magic Studios (davidmorais): an independent studio building developer tools, apps, and game systems. The site proves the studio is real and good, then turns a visit into a conversation.
+The public face of Dark Magic Studios (davidmorais): a ghost studio that makes developer tools and one wrestling game. The site is a showcase of what it has made.
 
 ## What this repository is
-A Next.js marketing site, studio portfolio, and **lead-gen funnel**. It is not a SaaS and has no backend, database, or accounts.
+A one-page Next.js showcase. It is not a SaaS and has no backend, database, or accounts.
 
 ## Target users
 1. **Game developers (clients)**: indie studios and teams who need tools, game systems, save formats, designer-facing tooling, or a codebase nobody wants to touch.
 2. **Developers**: people who might adopt Hocus (multi-agent harness generator) or follow the studio's work.
-3. **Collaborators ("familiars")**: contractors who apply at `/familiars`.
 
 ## Goals (in priority order)
 1. **Brand growth**: make Dark Magic Studios recognisable and credible to game devs and developers.
-2. **Lead generation**: visitors reach `hello@darkmagicstudios.com` with clear fit signals (see good/bad-fit lists on `/services`).
+2. **Lead generation**: visitors reach `hello@darkmagicstudios.com`.
 3. **Product awareness**: Hocus live, Vitreus in development, Signum free, Hextab and Pulsebook on the bench.
 
 ## Site map
 | Route | Purpose |
 |---|---|
-| `/` | Hero, studio intro, teasers (`HomeTeasers`), contact |
-| `/services` | What the studio does, good/bad fits, engagement model |
-| `/products` | Full portfolio: Building / Free tools / Coming |
-| `/products/hocus`, `/products/vitreus` | Product pages |
+| `/` | The whole site: studio mark, In release, Our games, In development, contact |
 | `/tools/signum` | Free client-side PDF fill-and-sign tool (no upload) |
-| `/familiars` | Apply to work with the studio |
+
+Retired routes (`/services`, `/products/*`, `/gitmoire`, `/familiars`) redirect to the matching part of `/` in `next.config.ts`.
 
 ## Portfolio (source of truth: `lib/products.ts`)
-| Product | Status |
-|---|---|
-| Hocus | Live |
-| Vitreus | In development |
-| Signum | Free tool |
-| Hextab | Early access soon, [hextab.app](https://hextab.app) (changelog, public roadmap, player feedback) |
-| Pulsebook | Coming soon (mood/habit journal with real cross-device sync) |
+| Product | Group | Status |
+|---|---|---|
+| Gitmoire | In release | Free, MIT, [gitmoire.dev](https://gitmoire.dev) |
+| Hocus | In release | Live |
+| Signum | In release | Free tool |
+| Dark Magic Themes | In release | Free on the VS Code Marketplace |
+| Booker Blitz | Our games | Steam Early Access, [bookerblitz.com](https://bookerblitz.com) |
+| Hextab | In development | Early access soon, [hextab.app](https://hextab.app) |
+| Vitreus | In development | Obsidian plugin |
+| Pulsebook | In development | Obsidian plugin |
 
 ## Analytics events
 Sent via `lib/gtag.ts`; naming per spell `ga-event-name`.
 | Action | Category | Where |
 |---|---|---|
-| `nav_click` | navigation | `NavBar` links |
-| `email_click` | contact | `NavBar`, contact CTAs |
+| `nav_click` | navigation | `SiteIndex` links |
+| `product_link_click` | products | `ProductLabel` links |
+| `copy_command` | products | `CopyCommand` |
+| `email_click` | contact | `ContactScene` |
 
 ## Design language
-Dark "void" backgrounds, "smoke" neutrals, **verdant green** accent (tokens in `app/globals.css`). Fonts: Cinzel (wordmark/headings), Cormorant Garamond, Manrope (body), JetBrains Mono (code). Tone: confident, quiet, no corporate sludge, honest about status.
+Dark "void" backgrounds, "smoke" neutrals, **verdant green** accent (tokens in `app/globals.css`). Font: JetBrains Mono throughout. Tone: confident, quiet, no corporate sludge, honest about status.
 
 ## Hard constraints
 - **Deadline**: none set yet.
