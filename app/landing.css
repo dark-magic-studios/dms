@@ -330,6 +330,25 @@
   outline: 2px solid var(--focus, var(--accent));
   outline-offset: 2px;
 }
+.wizards__save {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: var(--space-6, 24px);
+}
+.wizards__save-label {
+  color: var(--ink-quiet);
+  font-size: var(--type-sm);
+}
+.wizards__save-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.wizards__save .wa-button {
+  --wa-border: color-mix(in oklab, var(--ink) 22%, transparent);
+  --wa-surface: var(--void-3);
+  --wa-surface-hover: var(--void-5);
+  color: var(--ink);
+  font-size: var(--type-sm);
+}
 
 /* ---------- Booker Blitz: an arena opens in the dark ---------- */
 .game { --ink-soft: var(--ink); --ink-quiet: var(--ink); scroll-margin-top: -50vh; }
