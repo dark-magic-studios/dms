@@ -30,6 +30,7 @@ Retired routes (`/services`, `/products/*`, `/gitmoire`, `/familiars`) redirect 
 | Hocus | In release | Live |
 | Signum | In release | Free tool |
 | Dark Magic Themes | In release | Free on the VS Code Marketplace |
+| Dark Magic Avatars | In release | Live, MIT, on npm; live builder on the page |
 | Booker Blitz | Our games | Steam Early Access, [bookerblitz.com](https://bookerblitz.com) |
 | Hextab | In development | Early access soon, [hextab.app](https://hextab.app) |
 | Vitreus | In development | Obsidian plugin |

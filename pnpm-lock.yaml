@@ -23,6 +23,9 @@ importers:
       '@fontsource/manrope':
         specifier: ^5.3.2
         version: 5.3.2
+      dark-magic-avatars:
+        specifier: 0.2.1
+        version: 0.2.1(react@19.2.4)
       hocus:
         specifier: ^2.4.0
         version: 2.4.0
@@ -1002,6 +1005,11 @@ packages:
 
   damerau-levenshtein@1.0.8:
     resolution: {integrity: sha512-sdQSFB7+llfUcQHUQO3+B8ERRj0Oa4w9POWMI/puGtuf7gFywGmkaLCElnudfTiKZV+NvHqL0ifzdrI8Ro7ESA==}
+
+  dark-magic-avatars@0.2.1:
+    resolution: {integrity: sha512-qqwW5YffQlLq84e8bHUKAOYOWA/NtcI8TLSXmItiN6iRLVL5NGFbKY9CWpcohlPTxjVEImaZMiOabGv4wuDYAw==}
+    peerDependencies:
+      react: '>=17'
 
   data-view-buffer@1.0.2:
     resolution: {integrity: sha512-EmKO5V3OLXh1rtK2wgXRansaK1/mtVdTUEiEI0W8RkvgT05kfxaH29PliLnpLP73yYO6142Q72QNa8Wx/A5CqQ==}
@@ -3109,6 +3117,10 @@ snapshots:
   csstype@3.2.3: {}
 
   damerau-levenshtein@1.0.8: {}
+
+  dark-magic-avatars@0.2.1(react@19.2.4):
+    dependencies:
+      react: 19.2.4
 
   data-view-buffer@1.0.2:
     dependencies:

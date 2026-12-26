@@ -161,8 +161,33 @@ export const PULSEBOOK: Product = {
   threshold: 0,
 };
 
+export const DARK_MAGIC_AVATARS: Product = {
+  slug: "dark-magic-avatars",
+  name: "Dark Magic Avatars",
+  logo: "/logos/dark-magic-avatars.png",
+  kind: "Wizard avatars for React",
+  description:
+    "A tiny wizard for every user, bot and agent. Six bodies, hats, eyes, mouths, staffs and capes, each in its own colour, drawn vector or 8-bit. Build yours opposite.",
+  status: "Live, MIT. On npm as dark-magic-avatars.",
+  links: [
+    {
+      label: "Source on GitHub",
+      href: "https://github.com/davidsmorais/dark-magic-avatars",
+      external: true,
+    },
+    {
+      label: "dark-magic-avatars on npm",
+      href: "https://www.npmjs.com/package/dark-magic-avatars",
+      external: true,
+    },
+  ],
+  command: "npm i dark-magic-avatars",
+  solidity: 1,
+  threshold: 0,
+};
+
 export const PRODUCT_GROUPS = [
-  { label: "In release", products: [GITMOIRE, HOCUS, SIGNUM, DARK_MAGIC_THEMES] },
+  { label: "In release", products: [GITMOIRE, HOCUS, SIGNUM, DARK_MAGIC_THEMES, DARK_MAGIC_AVATARS] },
   { label: "Our games", products: [BOOKER_BLITZ] },
   { label: "In development", products: [HEXTAB, VITREUS, PULSEBOOK] },
 ];

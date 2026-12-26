@@ -5,6 +5,7 @@ import GlyphField from "@/components/landing/GlyphField";
 import SiteIndex from "@/components/landing/SiteIndex";
 import StudioScene from "@/components/landing/StudioScene";
 import ThemesScene from "@/components/landing/ThemesScene";
+import WizardsScene from "@/components/landing/WizardsScene";
 import { GITMOIRE, HEXTAB, HOCUS, PULSEBOOK, SIGNUM, VITREUS } from "@/lib/products";
 
 const Home = () => (
@@ -21,6 +22,7 @@ const Home = () => (
         <Exhibit product={HOCUS} layout="left" />
         <Exhibit product={SIGNUM} layout="small" />
         <ThemesScene />
+        <WizardsScene />
       </section>
       <section aria-labelledby="games-heading">
         <h2 className="group-heading" id="games-heading">
