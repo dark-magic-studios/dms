@@ -14,7 +14,7 @@
     "@fontsource/inter": "^5.2.8",
     "@fontsource/jetbrains-mono": "^5.3.1",
     "@fontsource/manrope": "^5.3.2",
-    "dark-magic-avatars": "0.3.0",
+    "dark-magic-avatars": "0.4.0",
     "hocus": "^2.4.0",
     "lucide-react": "^1.16.0",
     "next": "16.2.6",
