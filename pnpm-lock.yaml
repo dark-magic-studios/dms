@@ -24,8 +24,8 @@ importers:
         specifier: ^5.3.2
         version: 5.3.2
       dark-magic-avatars:
-        specifier: 0.2.1
-        version: 0.2.1(react@19.2.4)
+        specifier: 0.3.0
+        version: 0.3.0(react@19.2.4)
       hocus:
         specifier: ^2.4.0
         version: 2.4.0
@@ -1006,8 +1006,8 @@ packages:
   damerau-levenshtein@1.0.8:
     resolution: {integrity: sha512-sdQSFB7+llfUcQHUQO3+B8ERRj0Oa4w9POWMI/puGtuf7gFywGmkaLCElnudfTiKZV+NvHqL0ifzdrI8Ro7ESA==}
 
-  dark-magic-avatars@0.2.1:
-    resolution: {integrity: sha512-qqwW5YffQlLq84e8bHUKAOYOWA/NtcI8TLSXmItiN6iRLVL5NGFbKY9CWpcohlPTxjVEImaZMiOabGv4wuDYAw==}
+  dark-magic-avatars@0.3.0:
+    resolution: {integrity: sha512-DiGHhvOLPR2qcrAumNtPQ0hRs9LW9tOlHWhavsexhSYLtE10oxvo/8dghINj5fdBfJjt4wdV/PMOmabNE9cpFA==}
     peerDependencies:
       react: '>=17'
 
@@ -3118,7 +3118,7 @@ snapshots:
 
   damerau-levenshtein@1.0.8: {}
 
-  dark-magic-avatars@0.2.1(react@19.2.4):
+  dark-magic-avatars@0.3.0(react@19.2.4):
     dependencies:
       react: 19.2.4
 

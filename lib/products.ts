@@ -167,7 +167,7 @@ export const DARK_MAGIC_AVATARS: Product = {
   logo: "/logos/dark-magic-avatars.png",
   kind: "Wizard avatars for React",
   description:
-    "A tiny wizard for every user, bot and agent. Six bodies, hats, eyes, mouths, staffs and capes, each in its own colour, drawn vector or 8-bit. Build yours opposite.",
+    "A tiny wizard for every user, bot and agent. Six bodies, hats, eyes, mouths, staffs and capes, each in its own colour, four classes, and a vector or 8-bit style. Build yours opposite.",
   status: "Live, MIT. On npm as dark-magic-avatars.",
   links: [
     {
