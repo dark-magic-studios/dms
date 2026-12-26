@@ -1,7 +1,7 @@
 # Graph Report - C:\dev\dms  (2026-12-26)
 
 ## Corpus Check
-- 26 files · ~702,965 words
+- 26 files · ~663,732 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
@@ -1254,12 +1254,12 @@ Nodes (1): react
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `TemplateNamespace` connect `Community 9` to `Community 0`, `Community 1`, `Community 5`, `Community 7`?**
-  _High betweenness centrality (0.050) - this node is a cross-community bridge._
-- **Why does `warn()` connect `Community 1` to `Community 0`, `Community 2`, `Community 3`, `Community 4`, `Community 5`, `Community 7`, `Community 8`, `Community 10`, `Community 11`, `Community 12`, `Community 13`, `Community 14`, `Community 15`, `Community 16`, `Community 17`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
 - **Why does `ConfigNamespace` connect `Community 6` to `Community 0`, `Community 1`, `Community 5`, `Community 8`, `Community 11`?**
-  _High betweenness centrality (0.033) - this node is a cross-community bridge._
+  _High betweenness centrality (0.042) - this node is a cross-community bridge._
+- **Why does `TemplateNamespace` connect `Community 9` to `Community 0`, `Community 1`, `Community 5`, `Community 7`?**
+  _High betweenness centrality (0.035) - this node is a cross-community bridge._
+- **Why does `warn()` connect `Community 1` to `Community 0`, `Community 2`, `Community 3`, `Community 4`, `Community 5`, `Community 7`, `Community 8`, `Community 10`, `Community 11`, `Community 12`, `Community 13`, `Community 14`, `Community 15`, `Community 16`, `Community 17`?**
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **What connects `CSS_FONT_INFO`, `SYSTEM_FONT_INFO`, `FONT_INFO` to the rest of the system?**
   _757 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Community 0` be split into smaller, more focused modules?**

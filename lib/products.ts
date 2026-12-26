@@ -80,12 +80,17 @@ export const DARK_MAGIC_THEMES: Product = {
   logo: "/logos/dark-magic-themes.webp",
   kind: "Colour themes for VS Code",
   description:
-    "Seven themes for people who look at code all day. Pick one and this room changes with it.",
-  status: "Free on the VS Code Marketplace.",
+    "Nine themes for people who look at code all day. Pick one and this room changes with it.",
+  status: "Free.",
   links: [
     {
-      label: "Get the themes",
+      label: "VS Code Marketplace",
       href: "https://marketplace.visualstudio.com/items?itemName=DavidMorais.dark-magic-themes",
+      external: true,
+    },
+    {
+      label: "Open VSX",
+      href: "https://open-vsx.org/extension/DavidMorais/dark-magic-themes",
       external: true,
     },
     {
@@ -147,12 +152,12 @@ export const VITREUS: Product = {
 export const PULSEBOOK: Product = {
   slug: "pulsebook",
   name: "Pulsebook",
-  logo: "/logos/pulsebook.svg",
+  logo: "/logos/pulsebook.webp",
   kind: "Obsidian plugin",
   description: "A mood and habit journal. One tap a day, kept in your vault.",
   status: "In development.",
   links: [],
-  solidity: 0.42,
+  solidity: 0.66,
   threshold: 0,
 };
 
